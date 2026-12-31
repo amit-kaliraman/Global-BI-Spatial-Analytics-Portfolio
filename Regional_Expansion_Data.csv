@@ -1,0 +1,11 @@
+Region,Territory,City,Population_Millions,Avg_Income_USD,Competitor_Stores,Current_Revenue_USD,Logistics_Cost_USD
+North America,US-Northeast,New York,8.5,78000,14,1450000,320000
+North America,US-West,Los Angeles,3.9,72000,11,980000,260000
+North America,Canada-East,Toronto,2.9,68000,8,840000,210000
+Europe,UK-South,London,8.9,74000,15,1520000,350000
+Europe,Germany-Central,Frankfurt,0.8,76000,5,690000,140000
+Europe,France-North,Paris,2.1,71000,9,910000,230000
+Middle East,UAE-North,Dubai,3.5,82000,6,1380000,190000
+Middle East,UAE-Central,Abu Dhabi,1.5,85000,4,960000,150000
+Asia-Pacific,Singapore,Singapore,5.9,88000,7,1640000,240000
+Asia-Pacific,India-NCR,Gurugram,1.2,24000,6,540000,95000
